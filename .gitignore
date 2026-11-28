@@ -1,0 +1,8 @@
+# cerebro de la IA (se crea solo al aprender)
+cerebro.json
+cerebro.json.tmp
+
+# basura de Python
+__pycache__/
+*.pyc
+.venv/
